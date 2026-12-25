@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Морський бій</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="panel">
+    <h1>Морський бій</h1>
+    <p id="message" role="status"></p>
+
+    <div class="buttons" id="placing">
+      <button id="turn" onclick="turnShip()"></button>
+      <button onclick="placeRandomly()">Авто</button>
+      <button onclick="clearShips()">Очистити</button>
+      <button id="start" onclick="startBattle()">Почати бій</button>
+    </div>
+    <div class="buttons" id="playing">
+      <button onclick="newGame()">Нова гра</button>
+    </div>
+
+    <div class="fields">
+      <section>
+        <h2>Ваше поле</h2>
+        <div class="field" id="myField"></div>
+      </section>
+      <section>
+        <h2>Поле ПК</h2>
+        <div class="field" id="pcField"></div>
+      </section>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

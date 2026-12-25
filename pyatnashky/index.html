@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Гра 15: грає бот</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="panel">
+    <h1>Гра 15: грає бот</h1>
+    <div id="board"></div>
+    <p id="status" role="status"></p>
+    <p id="counter"></p>
+    <div class="buttons">
+      <button onclick="newGame()">Нова гра</button>
+      <button id="pause" onclick="togglePause()">Пауза</button>
+      <button onclick="showImpossible()">Позиція без розв'язку</button>
+    </div>
+    <label class="speed">Швидкість бота
+      <input type="range" id="speed" min="1" max="10" value="6">
+    </label>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
