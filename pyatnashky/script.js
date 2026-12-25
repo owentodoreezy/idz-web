@@ -147,10 +147,6 @@ function newGame() {
   startGame(shuffle());
 }
 
-function showImpossible() {
-  startGame([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 14, 0]);
-}
-
 function checkPosition() {
   if (!isSolvable(board)) {
     const row = Math.floor(board.indexOf(0) / SIZE) + 1;
